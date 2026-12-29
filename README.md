@@ -21,7 +21,7 @@ This repository index serves as a multi-domain catalog designed to accommodate o
 
 ### GEONMI-MEMS Core Series (1–7)
 
-| # | Repository / Module | Core Focus |
+| | Repository / Module | Core Focus |
 | :- | :--- | :--- |
 | **1** | [-GEONMI-MEMS-VLEO-Sync500](https://github.com/kadritalal38-cell/-GEONMI-MEMS-VLEO-Sync500) | Swarm GNC & 500Hz Deterministic Execution |
 | **2** | [GEONMI-MEMS-Zero-Heap-VLEO-Engine2](https://github.com/kadritalal38-cell/GEONMI-MEMS-Zero-Heap-VLEO-Engine2) | 6-DOF Coupled Flight Dynamics & Control Engine |

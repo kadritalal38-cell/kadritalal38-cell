@@ -1,3 +1,5 @@
+
+<img width="1344" height="756" alt="image_4c2fc94f" src="https://github.com/user-attachments/assets/9315603e-89b8-46ec-96e0-8132bd67fabd" />
 ### Aerospace & Mission-Critical Systems Architect | LL.M. & Philosophy
 **Deterministic C++17 (Zero-Heap) & Deep-Tech IP Portfolio**
 

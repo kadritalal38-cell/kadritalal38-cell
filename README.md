@@ -19,6 +19,18 @@ This repository index serves as a multi-domain catalog designed to accommodate o
 * **Domain B — Deterministic & Embedded Control:** Real-time, zero-allocation (`Zero-Heap`) C++17 software engines designed for strict memory safety and predictable execution.
 * **Domain C — Computational Logic & Governance:** Formal verification frameworks, algorithmic accountability, and the intersection of technical architecture with legal and philosophical logic.
 
+### GEONMI-MEMS Core Series (1–6)
+
+| # | Repository / Module | Core Focus |
+| :- | :--- | :--- |
+| **01** | [-GEONMI-MEMS-VLEO-Sync500](https://github.com/kadritalal38-cell/-GEONMI-MEMS-VLEO-Sync500) | Swarm GNC & 500Hz Deterministic Execution |
+| **02** | [GEONMI-MEMS-Zero-Heap-VLEO-Engine2](https://github.com/kadritalal38-cell/GEONMI-MEMS-Zero-Heap-VLEO-Engine2) | 6-DOF Coupled Flight Dynamics & Control Engine |
+| **03** | [GEONMI-MEMS-VLEO-AeroCore-3](https://github.com/kadritalal38-cell/GEONMI-MEMS-VLEO-AeroCore-3) | Aerodynamic Drag & Atomic Oxygen Adaptation Core |
+| **04** | [GEONMI-MEMS-Zero-Heap-4](https://github.com/kadritalal38-cell/GEONMI-MEMS-Zero-Heap-4) | Static Memory Boundary & Execution Guardrails |
+| **05** | [GEONMI-MEMS--zero-heap--VLEO-Logos5](https://github.com/kadritalal38-cell/GEONMI-MEMS--zero-heap--VLEO-Logos5) | FDIR Fail-Safe & Supervisory Safety Logic |
+| **06** | [GEONMI-MEMS-Zero-Heap-VLEO-SKYLink6](https://github.com/kadritalal38-cell/GEONMI-MEMS-Zero-Heap-VLEO-SKYLink6) | 84-Satellite Swarm Communications & Trajectory Link |
+
+
 ---
 
 ### IP Portfolio Structure & Naming Convention

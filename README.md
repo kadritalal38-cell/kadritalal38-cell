@@ -30,8 +30,7 @@ This repository index serves as a multi-domain catalog designed to accommodate o
 | **05** | [GEONMI-MEMS--zero-heap--VLEO-Logos5](https://github.com/kadritalal38-cell/GEONMI-MEMS--zero-heap--VLEO-Logos5) | FDIR Fail-Safe & Supervisory Safety Logic |
 | **06** | [GEONMI-MEMS-Zero-Heap-VLEO-SKYLink6](https://github.com/kadritalal38-cell/GEONMI-MEMS-Zero-Heap-VLEO-SKYLink6) | 84-Satellite Swarm Communications & Trajectory Link |
 
-
-| **07** | [GEONMI-MEMS-Zero-Heap-VLEO-Laser7](https://github.com/kadritalal38-cell/GEONMI-MEMS-Zero-Heap-VLEO-Laser7) | Deterministic Optical Laser Link & Precision Pointing Control |
+ **07** | [GEONMI-MEMS-Zero-Heap-VLEO-Laser7](https://github.com/kadritalal38-cell/GEONMI-MEMS-Zero-Heap-VLEO-Laser7) | Deterministic Optical Laser Link & Precision Pointing Control |
 
 ---
 
